@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState, useMemo } from "react";
 import { Calculator, ArrowUpRight, Package, Ship, Home } from "lucide-react";
+import { useLang } from "@/components/LanguageContext";
 
 type Mode = "kg" | "container" | "relocation";
 
@@ -19,6 +20,7 @@ const TRANSIT_DAYS = [
 ];
 
 export function LogisticsCalculator() {
+  const { t } = useLang();
   const [mode, setMode] = useState<Mode>("kg");
   const [weightKg, setWeightKg] = useState(250);
   const [containerSize, setContainerSize] = useState<"20ft" | "40ft">("40ft");
@@ -58,10 +60,10 @@ export function LogisticsCalculator() {
         </span>
         <div>
           <p className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-[#D97706]">
-            LIVE AED ESTIMATOR
+            {t("calc.eyebrow")}
           </p>
           <h2 className="text-xl font-extrabold text-[#0F172A] sm:text-2xl">
-            Detailed Logistics Cost Calculator
+            {t("calc.title")}
           </h2>
         </div>
       </div>
@@ -69,9 +71,9 @@ export function LogisticsCalculator() {
       {/* Mode Switcher */}
       <div className="mt-6 grid grid-cols-3 gap-2">
         {[
-          { id: "kg" as Mode, label: "Per KG", icon: Package },
-          { id: "container" as Mode, label: "Container", icon: Ship },
-          { id: "relocation" as Mode, label: "Relocation", icon: Home },
+          { id: "kg" as Mode, label: t("calc.kg"), icon: Package },
+          { id: "container" as Mode, label: t("calc.container"), icon: Ship },
+          { id: "relocation" as Mode, label: t("calc.relocation"), icon: Home },
         ].map((m) => {
           const Icon = m.icon;
           return (
@@ -217,7 +219,7 @@ export function LogisticsCalculator() {
       <div className="mt-6 flex flex-col justify-between gap-4 rounded-xl bg-[#0F172A] p-5 text-[#F8FAFC] sm:flex-row sm:items-center">
         <div>
           <span className="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-[#F59E0B]">
-            ESTIMATED FREIGHT COST
+            {t("calc.estimate")}
           </span>
           <div className="mt-1 text-3xl font-extrabold tracking-tight">
             AED {estimate.total.toLocaleString()}
@@ -230,7 +232,7 @@ export function LogisticsCalculator() {
           href={`/contact?service=${encodeURIComponent(`Calculator Estimate: AED ${estimate.total.toLocaleString()} (${mode})`)}#quote-form`}
           className="inline-flex items-center justify-center gap-1.5 rounded-md bg-[#D97706] px-5 py-3 text-sm font-bold text-[#F8FAFC] transition-colors hover:bg-[#B45309]"
         >
-          <span>Lock This Rate</span>
+          <span>{t("calc.lock")}</span>
           <ArrowUpRight className="h-4 w-4" />
         </Link>
       </div>

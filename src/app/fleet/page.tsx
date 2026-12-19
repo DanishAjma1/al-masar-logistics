@@ -7,6 +7,7 @@ import { CORRIDOR_STOPS } from "@/data/logistics";
 import { EaseHeading } from "@/components/story/EaseHeading";
 import { RevealSection } from "@/components/story/RevealSection";
 import { QuoteTriggerButton } from "@/components/QuoteTriggerButton";
+import { T } from "@/components/LanguageContext";
 
 export default function FleetPage() {
   const roadRef = useRef<HTMLDivElement>(null);
@@ -36,20 +37,18 @@ export default function FleetPage() {
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#F59E0B]">
-              01 / FLEET &amp; BONDED HUBS
+              <T k="fleet.eyebrow" />
             </p>
             <EaseHeading className="mt-3 text-4xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
-              Four Hubs. One <span className="text-[#F59E0B]">Corridor.</span>
+              <T k="fleet.title1" /> <span className="text-[#F59E0B]"><T k="fleet.title2" /></span>
             </EaseHeading>
             <p className="mt-5 text-base leading-relaxed text-[#F8FAFC]/80">
-              GPS-sealed air-ride trucks and climate-controlled bonded hubs
-              linking Jebel Ali, Abu Dhabi, Sharjah, and the GCC highway
-              network.
+              <T k="fleet.body" />
             </p>
             <div className="mt-8">
               <QuoteTriggerButton
                 service="Dedicated Fleet Contract"
-                label="Reserve Fleet Capacity"
+                label={<T k="fleet.cta" />}
                 className="inline-flex items-center gap-2 rounded-md bg-[#D97706] px-6 py-3.5 text-sm font-bold text-[#F8FAFC] transition-colors hover:bg-[#B45309]"
               />
             </div>

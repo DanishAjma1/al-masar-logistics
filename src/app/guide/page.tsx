@@ -1,6 +1,7 @@
 import { CheckCircle2, FileCheck2, AlertTriangle } from "lucide-react";
 import { EaseHeading } from "@/components/story/EaseHeading";
 import { QuoteTriggerButton } from "@/components/QuoteTriggerButton";
+import { T } from "@/components/LanguageContext";
 
 const TOPICS = [
   {
@@ -67,14 +68,13 @@ export default function GuidePage() {
       <section className="bg-[#0F172A] py-20 text-[#F8FAFC] lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#F59E0B]">
-            OPERATIONAL HANDBOOK
+            <T k="guide.eyebrow" />
           </p>
           <EaseHeading className="mt-3 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-            UAE Shipping &amp; Relocation Guide.
+            <T k="guide.title" />
           </EaseHeading>
           <p className="mt-4 max-w-2xl text-base text-[#F8FAFC]/75">
-            Step-by-step customs procedures, relocation checklists, and exactly
-            how our 24/7 Control Tower protects your cargo if an exception occurs.
+            <T k="guide.body" />
           </p>
         </div>
       </section>

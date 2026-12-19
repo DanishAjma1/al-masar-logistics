@@ -1,5 +1,6 @@
 import { ShieldCheck } from "lucide-react";
 import { EaseHeading } from "@/components/story/EaseHeading";
+import { T } from "@/components/LanguageContext";
 
 const CLAUSES = [
   {
@@ -45,14 +46,13 @@ export default function TermsPage() {
       <section className="bg-[#0F172A] py-20 text-[#F8FAFC] lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#F59E0B]">
-            LEGAL &amp; SLA GOVERNANCE
+            <T k="terms.eyebrow" />
           </p>
           <EaseHeading className="mt-3 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-            Terms &amp; Conditions.
+            <T k="terms.title" />
           </EaseHeading>
           <p className="mt-4 max-w-2xl text-base text-[#F8FAFC]/75">
-            Transparent service-level commitments, customs liability terms, and
-            all-risk transit coverage governing all Al-Masar Logistics UAE shipments.
+            <T k="terms.body" />
           </p>
         </div>
       </section>

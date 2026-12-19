@@ -7,6 +7,7 @@ import { EaseHeading } from "@/components/story/EaseHeading";
 import { RevealSection } from "@/components/story/RevealSection";
 import { QuoteTriggerButton } from "@/components/QuoteTriggerButton";
 import { LogisticsCalculator } from "@/components/LogisticsCalculator";
+import { T } from "@/components/LanguageContext";
 
 const CATEGORIES = ["All", "Relocations", "Freight", "Warehousing", "Customs"] as const;
 
@@ -37,15 +38,14 @@ export default function ServicesPage() {
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#F59E0B]">
-            01 / INTEGRATED SERVICES
+            <T k="services.eyebrow" />
           </p>
           <EaseHeading className="mt-3 max-w-3xl text-4xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
-            Built for <span className="text-[#F59E0B]">Zero-Delay</span>{" "}
-            Logistics.
+            <T k="services.title1" /> <span className="text-[#F59E0B]"><T k="services.accent" /></span>{" "}
+            <T k="services.title2" />
           </EaseHeading>
           <p className="mt-4 max-w-2xl text-base text-[#F8FAFC]/80">
-            From DIFC office relocations to Jebel Ali FCL freight and Mirsal-2
-            customs clearance, every contract is backed by a 99.4% on-time SLA.
+            <T k="services.body" />
           </p>
         </div>
       </section>

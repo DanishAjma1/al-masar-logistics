@@ -11,6 +11,7 @@ import { EaseHeading } from "@/components/story/EaseHeading";
 import { RevealSection } from "@/components/story/RevealSection";
 import { RelocationRevolver } from "@/components/story/RelocationRevolver";
 import { QuoteTriggerButton } from "@/components/QuoteTriggerButton";
+import { T } from "@/components/LanguageContext";
 
 const PACKAGES = [
   {
@@ -44,27 +45,25 @@ export default function RelocationsPage() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#D97706]">
-              01 / UAE &amp; GCC RELOCATIONS
+              <T k="reloc.eyebrow" />
             </p>
             <EaseHeading className="mt-3 text-4xl font-extrabold leading-[1.03] tracking-tight sm:text-5xl lg:text-6xl">
-              Zero-Stress Villa &amp; Corporate Moves.
+              <T k="reloc.title" />
             </EaseHeading>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-[#0F172A]/75">
-              Engineered for executives, diplomats, and headquarters relocating
-              across Dubai, Abu Dhabi, and the wider GCC without losing a single
-              workday.
+              <T k="reloc.body" />
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <QuoteTriggerButton
                 service="Relocations Hero Survey"
-                label="Book Free Video Survey"
+                label={<T k="reloc.cta" />}
                 className="inline-flex items-center gap-2 rounded-md bg-[#D97706] px-6 py-3.5 text-sm font-bold text-[#F8FAFC] hover:bg-[#B45309]"
               />
               <Link
                 href="/tracking"
                 className="inline-flex items-center gap-2 rounded-md border border-[#0F172A]/20 px-5 py-3.5 text-sm font-bold text-[#0F172A] hover:border-[#D97706]"
               >
-                <span>Track Active Move</span>
+                <span><T k="reloc.track" /></span>
               </Link>
             </div>
           </div>
@@ -92,10 +91,10 @@ export default function RelocationsPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#D97706]">
-              03 / RELOCATION TIERS
+              <T k="reloc.tiers.eyebrow" />
             </p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-5xl">
-              Tailored Move Architectures.
+              <T k="reloc.tiers.title" />
             </h2>
           </div>
 

@@ -5,6 +5,7 @@ import { Search, CheckCircle2, Clock } from "lucide-react";
 import { SAMPLE_TRACKING } from "@/data/logistics";
 import { EaseHeading } from "@/components/story/EaseHeading";
 import { RevealSection } from "@/components/story/RevealSection";
+import { T } from "@/components/LanguageContext";
 
 export default function TrackingPage() {
   const [input, setInput] = useState("ALM-9042");
@@ -27,16 +28,13 @@ export default function TrackingPage() {
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="font-mono text-xs font-bold uppercase tracking-[0.25em] text-[#F59E0B]">
-            01 / LIVE TELEMETRY
+            <T k="track.eyebrow" />
           </p>
           <EaseHeading className="mt-3 text-4xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">
-            Track Your <span className="text-[#F59E0B]">Shipment.</span>
+            <T k="track.title1" /> <span className="text-[#F59E0B]"><T k="track.title2" /></span>
           </EaseHeading>
           <p className="mt-4 max-w-2xl text-base text-[#F8FAFC]/80">
-            Enter your Al-Masar Waybill ID (try{" "}
-            <strong className="text-[#F8FAFC]">ALM-9042</strong> or{" "}
-            <strong className="text-[#F8FAFC]">ALM-7718</strong>) for live GPS
-            and customs clearance milestones.
+            <T k="track.body" />
           </p>
 
           <form
@@ -60,7 +58,7 @@ export default function TrackingPage() {
             type="submit"
             className="rounded-full bg-[#D97706] px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-[#F8FAFC] hover:bg-[#B45309]"
           >
-            Track
+            <T k="track.btn" />
           </button>
         </form>
         </div>
